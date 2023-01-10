@@ -1,1 +1,2 @@
-Welcome to the quranbot wiki!
+بوت مبرمج لوجه الله تعالى, لا يوجد بوت مستضاف لاكن يمكنك أنت أستضافة على خادم خاص بك
+<br/> اتبع خطوات التثبيت على خوادم اللنكس _https://github.com/HazemMeqdad/quranbot#setup-steps_
